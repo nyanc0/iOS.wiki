@@ -1,0 +1,4 @@
+- [ ] 一通り[ガイドライン](https://developer.apple.com/design/human-interface-guidelines/ios/overview/themes/)を読む
+- [ ] [ヒント](https://developer.apple.com/jp/design/tips/)を読む
+- [ ] Xcodeの設定
+ - https://qiita.com/OSR108/items/4b23b13bd23feada1921
